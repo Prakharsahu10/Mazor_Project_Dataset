@@ -1,0 +1,8 @@
+# Professional Web Image Scraper Requirements
+# Install with: pip install -r requirements.txt
+
+Pillow>=9.0.0          # Image processing and blur effects
+requests>=2.25.0       # HTTP requests for downloading images
+beautifulsoup4>=4.9.0  # HTML parsing for web scraping
+lxml>=4.6.0            # Fast XML/HTML parser
+urllib3>=1.26.0        # URL handling utilities
